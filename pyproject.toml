@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "factchecking"
+version = "1.0.0"
+description = "Fact-checking tool for text claims and screenshots with OpenAI Chat Completions, EasyOCR, offline heuristics, and Streamlit UI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Dhruv Kumar"},
+]
+dependencies = []
+
+[project.optional-dependencies]
+ui = [
+    "streamlit>=1.35.0",
+]
+llm = [
+    "openai>=1.0.0",
+]
+ocr = [
+    "easyocr>=1.7.0",
+]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["prompt", "image_to_text", "user_input", "app"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

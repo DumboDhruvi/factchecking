@@ -1,0 +1,7 @@
+# Core offline heuristic fact-checking uses the Python standard library only.
+# Optional Streamlit web UI:
+# streamlit>=1.35.0
+# Optional OpenAI live mode:
+# openai>=1.0.0
+# Optional EasyOCR image text extraction:
+# easyocr>=1.7.0
